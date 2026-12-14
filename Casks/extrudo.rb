@@ -3,8 +3,8 @@
 # not edit by hand. Install with `brew install --cask zoltanf/extrudo/extrudo`.
 
 cask "extrudo" do
-  version "0.11.0"
-  sha256 "74206dd4195cafd4f690a2125f9c6bec69718f1e00e5193d7ee81ffbad8d2466"
+  version "0.12.0"
+  sha256 "87faf9fed507157bd6253038fa27c030bb87fc385f8385bc6549850c19ec31cb"
 
   url "https://github.com/zoltanf/extrudo/releases/download/v#{version}/extrudo-#{version}-mac-arm64.zip"
   name "Extrudo"
